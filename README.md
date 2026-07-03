@@ -183,6 +183,19 @@ GitHub:
 https://github.com/ilynl7
 
 ---
+## Acknowledgements
+
+This project builds upon ideas and implementations from the following open-source projects:
+
+- **RandomName132333 / nulls-connect-client**
+  - https://github.com/RandomName132333/nulls-connect-client
+  - Used as a reference for the Nulls Connect authentication flow and account token retrieval.
+
+- **DenysDt / nullsid-sniper**
+  - https://github.com/DenysDt/nullsid-sniper
+  - Used as a reference for the username sniping logic and request flow.
+
+Both projects served as references while developing this interactive CLI. The codebase has been adapted and combined into a single workflow with an interactive interface, automatic account selection, and token retrieval.
 
 ## License
 
